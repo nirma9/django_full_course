@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang = "en">
+               <head>
+                              <meta charset = "UTF-8"/>
+                              <title>{%block title %}My site {% endblock%}</title>
+                              <link rel="stylesheet" href="{%static 'myapp/style.css'%}">
+                              
+
+               </head>
+               {% comment %} common navbar 
+                {% endcomment %}
+                {% comment %} {%include 'partials/navbar.html'%} {% endcomment %}
+                <body>
+                {%block content %}{%endblock%}
+                {% include 'partials/navbar.html'%}
+               <h1>Home page</h1>
+                
+              <a href="{%url 'home'%}">Back to home </a>
+
+            {% comment %} <h1>Django static example</h1>
+              <img src="{% static 'myapp\LOGO TIPTOP.png'%}" alt="logo"> {% endcomment %}
+              <h1>Hello static</h1>
+             <script src="{% static 'myapp/script.js'%}"></script> 
+
+
+
+                
+
+                <footer>
+                              &copy; 2025 myproject </footer>
+                </body>
+                </html>
+                

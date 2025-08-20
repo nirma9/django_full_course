@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Home | Mysite {% endblock %} 
+
+{%block content%}
+<h1>Home page </h1>
+<p> Hello {{name}} </p>
+
+
+
+
+<p> {{name|upper}}</p>
+
+{%if name == "Amit"%}
+<p> welcome back! </p>
+{%endif%}
+{%endblock%}
